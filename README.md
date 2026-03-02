@@ -7,7 +7,7 @@ Curated Claude Code plugins for skills, workflows, and productivity tools.
 Add this marketplace to Claude Code:
 
 ```bash
-/plugin marketplace add ThomasLee94/superpowers-marketplace
+/plugin marketplace add tlee-creator/superpowers-marketplace
 ```
 
 ## Available Plugins
@@ -86,7 +86,7 @@ superpowers-marketplace/
 
 ## Support
 
-- **Issues**: https://github.com/ThomasLee94/superpowers-marketplace/issues
+- **Issues**: https://github.com/tlee-creator/superpowers-marketplace/issues
 - **Core Plugin**: https://github.com/ThomasLee94/superpowers
 
 ## License
